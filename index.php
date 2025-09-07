@@ -58,6 +58,21 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     ul{margin:8px 0 0 18px}
     code{background:#f2f2f2;padding:2px 4px;border-radius:4px}
     #dice-gif{display:none;margin-top:20px}
+
+    .button-link {
+      display:inline-block;
+      margin-bottom:20px;
+      padding:10px 16px;
+      background:#007bff;
+      color:#fff !important;
+      font-weight:bold;
+      text-decoration:none;
+      border-radius:6px;
+      transition:background .2s ease-in-out;
+    }
+    .button-link:hover {
+      background:#0056b3;
+    }
   </style>
   <script>
     function showDiceAnimation(){
@@ -72,6 +87,9 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
   </script>
 </head>
 <body>
+  <!-- Top Button to Project Debrief -->
+  <a class="button-link" href="project_debrief.php">📄 Project Debrief</a>
+
   <h1>Dice Roller</h1>
 
   <form id="roller-form" method="post" onsubmit="return showDiceAnimation();">
